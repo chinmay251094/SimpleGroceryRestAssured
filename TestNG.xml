@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Grocery Store API Suite" verbose="1" parallel="false">
+
+    <test name="Product API Tests">
+        <classes>
+            <class name="products.ProductTest"/>
+        </classes>
+    </test>
+
+    <!-- Uncomment this section when you add Cart and Order test classes -->
+    <!--
+    <test name="Cart API Tests">
+        <classes>
+            <class name="carts.CartTest"/>
+        </classes>
+    </test>
+
+    <test name="Order API Tests">
+        <classes>
+            <class name="orders.OrderTest"/>
+        </classes>
+    </test>
+    -->
+
+</suite>
